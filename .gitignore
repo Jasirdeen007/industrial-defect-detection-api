@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+*.db
+*.egg-info/
+.vscode/
+*.onnx
+*.pt
+models/*
+!models/.gitkeep
+runs/
+mlruns/
+wandb/
+data/defect_log.db
+neu_dataset_yolo/
+notebooks/.ipynb_checkpoints/
